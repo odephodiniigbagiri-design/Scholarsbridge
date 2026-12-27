@@ -12,6 +12,7 @@ const SECTIONS = [
   ['payments', 'Payments', () => import('./admin/payments.js')],
   ['students', 'Students', () => import('./admin/students.js')],
   ['mocks', 'Mock Challenge', () => import('./admin/mocks.js')],
+  ['free-mock', 'Free Mock', () => import('./admin/free-mock.js')],
   ['videos', 'Videos', () => import('./admin/videos.js')],
   ['plans', 'Packages', () => import('./admin/plans.js')],
   ['attendance', 'Attendance', () => import('./admin/attendance.js')],
